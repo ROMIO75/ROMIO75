@@ -21,7 +21,7 @@
 | App | Status | Description | Links |
 | :--- | :--- | :--- | :--- |
 | **Sibkai Map** | Available (Free) | Lightweight, privacy-first Windows viewer & navigator for **KML** and **GeoJSON** territory maps (OpenStreetMap, GPS, 15 languages). | [Microsoft Store](https://apps.microsoft.com/detail/9p6dm2vgkcdf) · [Hub](https://github.com/ROMIO75/sibkai-map-field) |
-| **Sibkai Map Pro** | Microsoft Store (Paid) | Territory map editor for Windows — draw, edit, color-code, and export custom territory polygons (**KML** & **GeoJSON**, OpenStreetMap, 15 languages). | [Microsoft Store](https://apps.microsoft.com/detail/9PN9N1W3TN63) · [Hub](https://github.com/ROMIO75/sibkai-map-pro) |
+| **Sibkai Map Pro** | **Available (One-Time Purchase)** | Territory map editor for Windows — draw, edit, color-code, and export custom territory polygons (**KML** & **GeoJSON**, OpenStreetMap, 15 languages). | [Microsoft Store](https://apps.microsoft.com/detail/9PN9N1W3TN63) · [Hub](https://github.com/ROMIO75/sibkai-map-pro) · [Release v1.0.2.0](https://github.com/ROMIO75/sibkai-map-pro/releases/tag/v1.0.2.0) |
 
 ---
 
